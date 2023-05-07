@@ -9,5 +9,6 @@
 
 [Feature List](https://github.com/StevenBradleyA/airdnc/wiki/Feature-List)
 
-
 [Store Shape](https://github.com/StevenBradleyA/airdnc/wiki/Store-Shape)
+
+[Store Shape](https://github.com/StevenBradleyA/airdnc/wiki/User-Stories)
