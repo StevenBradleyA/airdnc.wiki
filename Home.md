@@ -11,4 +11,4 @@
 
 [Store Shape](https://github.com/StevenBradleyA/airdnc/wiki/Store-Shape)
 
-[Store Shape](https://github.com/StevenBradleyA/airdnc/wiki/User-Stories)
+[User Stories](https://github.com/StevenBradleyA/airdnc/wiki/User-Stories)
