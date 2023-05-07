@@ -1,4 +1,4 @@
-<h2 align="center">Welcome to the airbnb-clone-project wiki! </h2>
+<h2 align="center">Welcome to the airdnc wiki! </h2>
 
 
 
