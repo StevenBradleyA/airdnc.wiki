@@ -1,4 +1,4 @@
-<h2 align="center">Welcome to the airdnc wiki! </h2>
+<h2 align="center">Welcome to the Airdnc wiki! </h2>
 
 
 
@@ -10,4 +10,4 @@
 [Feature List](https://github.com/StevenBradleyA/airdnc/wiki/Feature-List)
 
 
-[Store Shape](https://github.com/StevenBradleyA/airdnc/wiki/Database-Schema)
+[Store Shape](https://github.com/StevenBradleyA/airdnc/wiki/Store-Shape)
