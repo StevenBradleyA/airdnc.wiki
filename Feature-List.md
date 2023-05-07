@@ -34,57 +34,51 @@ DELETE your created Spot.
 
 # Full Feature: Reviews  ✍️
 
-### For a Listing Comment:
+### For a Spot Review:
 
 
-Within the app, the user should be able to interact with comments on each listing. For comments, the user should be able to:
+Within the app, the user should be able to interact with reviews on each spot. For reviews, the user should be able to:
 
 ```bash
-CREATE new comments on a listing. 
+CREATE new reviews on a spot. 
 ```
 ```bash
 READ comments.
 ```
 ```bash
-UPDATE one’s own comment, but not those of others.
+UPDATE one’s own review, but not those of others.
 ```
 ```bash
-DELETE one’s own comment, but not those of others.
+DELETE one’s own review, but not those of others.
 ```
-Comments can add more insight and bring attention to a listing as well as make the user experience more fun.
 
+# Full Feature: Bookings  📚
 
+### For a Booking:   
 
-
-# Partial Feature: Liking Comments  👍
-
-### For a Workspace:   
-
-The app will have workspaces that house channels and direct messages. A user should be able to
-invite all users to a workspace.
+The app will have bookings allowing the user to book out a spot for a period of time.
 
 ```bash
-CREATE a like on a comment.
+CREATE a booking for a spot.
 ```
 ```bash
-READ all of the current likes on a comment.
+READ all of the booking dates for a spot.
 ```
 ```bash
-DELETE your like on a comment.
+UPDATE the user's booking dates for a spot.
+```
+```bash
+DELETE your booking.
 ```
 
-# Partial Feature: Users 👥
+# Partial Feature: Google Maps API 🗺️
 
-### For a User:
+### For Google Maps:
 
 A user should be able to update and delete their account:
 
 ```bash
-DELETE a signed in User on the dashboard
-```
-```bash
-DELETE a user
+READ a user will able to see the location of the spot
 ```
 
-# Features Following Capstone:
 
