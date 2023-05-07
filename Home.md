@@ -1,9 +1,11 @@
-Welcome to the airbnb-clone-project wiki!
+<h2 align="center">Welcome to the airbnb-clone-project wiki! </h2>
 
-[Feature List](https://github.com/StevenBradleyA/airdnc/wiki/Feature-List)
 
-[Database Schema](https://github.com/StevenBradleyA/airdnc/wiki/Database-Schema)
+
+
 
 [API Documentation](https://github.com/StevenBradleyA/airdnc/wiki/API-Route-Documentation)
 
+[Database Schema](https://github.com/StevenBradleyA/airdnc/wiki/Database-Schema)
 
+[Feature List](https://github.com/StevenBradleyA/airdnc/wiki/Feature-List)
