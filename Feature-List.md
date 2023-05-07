@@ -75,7 +75,7 @@ DELETE your booking.
 
 ### For Google Maps:
 
-A user should be able to update and delete their account:
+A user will be able to see a spot on Google Maps:
 
 ```bash
 READ a user will able to see the location of the spot
