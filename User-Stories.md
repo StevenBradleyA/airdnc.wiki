@@ -31,48 +31,41 @@ As a user, I want to see the reviews of other users, so that I can make informed
       * If successful, I should see my new review added to the top of the reviews.
 ## READ
 * I would like to read both my reviews and other user's reviews by scrolling down the page. 
-     * I should be able to see all comments for a specific listing when I click on a listing.
+     * I should be able to see all reviews for a specific spot when I click on a spot.
 
 ## UPDATE
-* I would like the ability to edit my comments by clicking an edit button above my comment. 
-     * If successful, I should see my new updated comment. 
+* I would like the ability to edit my reviews by clicking an edit button above my review. 
+     * If successful, I should see my new updated review. 
 
 ## DELETE 
-* As a user, I want to be able to remove my previously written comment. 
-     * If successful, I should see my new deleted comment disappear as I click the delete button. 
+* As a user, I want to be able to remove my previously written review. 
+     * If successful, I should see my new deleted review disappear as I click the delete button. 
 
 
 ## Bookings  📚
 
 ## CREATE 
-* I want to be able to click on a thumbs up button and like a comment.
-      * If successful, I should see the thumbs up change color and the like counter increase.
+* I want to be able reserve a bookings for a specific of spot.
+      * If successful, I should see my new booking for a spot.
 ## READ
-* I would like to see all the likes displayed on each user's comments by seeing a counter. 
-     * I should be able to see all the comments I have liked by the change in color when scrolling through the comments. 
+* I want to be able to see all my bookings for a spot
+     * I should be able to see all the bookings I have on the profile page. 
 
 ## DELETE 
-* As a user, I want to be able to remove my previously liked comment by clicking the thumbs up again. 
-     * If successful, I should see my the counter decrease and the button return to normal. 
+* As a user, I want to be able to remove my previous booking by clicking the delete booking button.
+     * If successful, I should see my booking removed from the calendar. 
 
 
 # Google Maps API 🗺️
 
-As a user of Keeby, I want to be able to quickly navigate the site at any time using a nav bar. As a new user to the site, I would like to see a `sign up` button that allows me to fill out my information. As an existing user, I would like to see a `log in` button that allows me to fill in my pre-existing information. Once, I am logged in I would like to only see a user icon on the nav bar allowing me to see my profile.
+As a user of Airdnc, I want to be able to see the location of a spot on google maps
 
-### For a User:
+### For a Google Maps:
 
 
-## UPDATE
-* By clicking on the user icon I can select a my profile button that will take me to a page where I can see my profile. 
-     * When I click on an edit button I will be able to change the information about my profile. 
-     * If successful I will be able to see that information update. 
-
-## DELETE
-* By clicking on the user icon I can select a my profile button that will take me to a page where I can see my profile. 
-     * When I click on an delete button I will be able to delete my profile. 
-     * I want to be prompted with a warning text making sure I want to delete my account. 
-     * If successful I will be logged out, returned to home, and no longer able to see my account. 
+## READ
+* By clicking on a spot I want to be able to see the location of the spot via google maps. 
+     * When I click on the maps I want it to open full screen. 
 
 
 
