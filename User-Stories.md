@@ -1,6 +1,6 @@
 # User Stories
 
-## Full Feature: Spots 🏠
+## Spots 🏠
 
 
 ### CREATE
@@ -22,7 +22,7 @@
 * As a seller, I would like the option to delete my listing by clicking a delete listing button on my specific listing 
      * If successful, I should no longer be able to search for my listing or see it scrolling on the homepage. 
 
-## Full Feature: Reviews  ✍️
+## Reviews  ✍️
 
 
 As a user of Keeby, I want to easily communicate with sellers and other users, so that I can ask questions, get clarification, and make informed decisions about buying a keyboard through comments.
@@ -43,7 +43,7 @@ As a user of Keeby, I want to easily communicate with sellers and other users, s
      * If successful, I should see my new deleted comment disappear as I click the delete button. 
 
 
-## Full Feature: Bookings  📚
+## Bookings  📚
 
 ## CREATE 
 * I want to be able to click on a thumbs up button and like a comment.
@@ -57,7 +57,7 @@ As a user of Keeby, I want to easily communicate with sellers and other users, s
      * If successful, I should see my the counter decrease and the button return to normal. 
 
 
-# Partial Feature: Google Maps API 🗺️
+# Google Maps API 🗺️
 
 As a user of Keeby, I want to be able to quickly navigate the site at any time using a nav bar. As a new user to the site, I would like to see a `sign up` button that allows me to fill out my information. As an existing user, I would like to see a `log in` button that allows me to fill in my pre-existing information. Once, I am logged in I would like to only see a user icon on the nav bar allowing me to see my profile.
 
