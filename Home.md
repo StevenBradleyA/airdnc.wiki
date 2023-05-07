@@ -1,4 +1,4 @@
-<h2 align="center">Welcome to the Airdnc wiki! </h2>
+<h2 align="center">Welcome to the Airdnc wiki! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"/></h2>
 
 
 
