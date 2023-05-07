@@ -4,34 +4,33 @@
 
 
 ### CREATE
-* I would like to click a button on the nav bar allowing me to create a listing
-     * When I click create a listing I want to be taken to a new page where I can enter my listing information. 
-     * If successful, I should be able to search for my new listing or find it by scrolling on the homepage. 
-     * I want to list my board on Keeby, so that I can reach a large audience of potential buyers and get the best price for my keyboard.
+* I would like to click a button on the nav bar allowing me to create a spot
+     * When I click the button, I should be directed to a page where I can enter information about my spot, such as title, description, location, and price.
+     * If successful, my new listing should be searchable and visible on the homepage.
 
 ### READ
-* When I click on the site, I would like to browse all the available listings instantly.
-     *I would like to see a display image, price and brief description for each keyboard.
+* When I click on the site, I would like to browse all the available spots instantly.
+     *I would like to see a display image, price, location, and average rating. 
      *I would like to see a slideshow at the top of the homepage to quickly see different listings.
 
 ### UPDATE
-* As a seller, I would like to update my listings information such as a listing name, price, and description by clicking an edit listing button on my specific listing
-     * If successful I should see my listing update with the correct information. 
+* As a seller, I would like to update my spots information such as a spot name, price, description, location, and images by clicking an edit spot button on my specific listing
+     * If successful, my updated information should be displayed on the spot. 
 
 ### DELETE
-* As a seller, I would like the option to delete my listing by clicking a delete listing button on my specific listing 
-     * If successful, I should no longer be able to search for my listing or see it scrolling on the homepage. 
+* As a seller, I would like the option to delete my spot by clicking a delete spot button on a specific spot 
+     * If successful, I should no longer be able to search for my spot or see it scrolling on the homepage. 
 
 ## Reviews  ✍️
 
 
-As a user of Keeby, I want to easily communicate with sellers and other users, so that I can ask questions, get clarification, and make informed decisions about buying a keyboard through comments.
+As a user, I want to see the reviews of other users, so that I can make informed decisions about booking a spot through Airdnc.
 
 ## CREATE 
-* I want to be able to click on a box and write a comment on a listing.
-      * If successful, I should see my new comment added to the bottom of the comments.
+* I want to be able to click on a box and write a review for a spot.
+      * If successful, I should see my new review added to the top of the reviews.
 ## READ
-* I would like to read both my comments and other user's comments by scrolling down the page. 
+* I would like to read both my reviews and other user's reviews by scrolling down the page. 
      * I should be able to see all comments for a specific listing when I click on a listing.
 
 ## UPDATE
